@@ -50,7 +50,7 @@ trading_bot/
 
 ```bash
 # Clone the repository
-git clone <repo-url>
+git clone https://github.com/AyushBurde/anything.ai.git
 cd trading_bot
 
 # Create a virtual environment (recommended)
