@@ -1,0 +1,14 @@
+2026-04-16 23:42:09 | INFO     | trading_bot | Logging initialized → logs\trading_bot_20260416_234209.log
+2026-04-16 23:42:09 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-04-16 23:42:09 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-04-16 23:42:09 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-04-16 23:42:09 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-04-16 23:42:09 | DEBUG    | trading_bot.validators | Price validated: 80000.0
+2026-04-16 23:42:09 | INFO     | trading_bot.validators | All parameters validated: LIMIT SELL BTCUSDT qty=0.001 price=80000.0 stop=None
+2026-04-16 23:42:09 | DEBUG    | trading_bot.client | BinanceClient initialized (key=…PhHfWa)
+2026-04-16 23:42:09 | DEBUG    | trading_bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.001, 'type': 'LIMIT', 'price': 80000.0, 'timeInForce': 'GTC'}
+2026-04-16 23:42:09 | INFO     | trading_bot.orders | Placing LIMIT SELL order: BTCUSDT qty=0.001 price=80000.0 stop=None
+2026-04-16 23:42:09 | DEBUG    | trading_bot.client | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.001, 'type': 'LIMIT', 'price': 80000.0, 'timeInForce': 'GTC', 'timestamp': 1776363129813}
+2026-04-16 23:42:10 | DEBUG    | trading_bot.client | API Response: HTTP 200 | body={"orderId":13040553565,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"D0AAD2CwdkObAjH9yeDV6S","price":"80000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-04-16 23:42:10 | INFO     | trading_bot.orders | Order placed successfully: orderId=13040553565 status=NEW
+2026-04-16 23:42:10 | INFO     | trading_bot | Order command completed successfully.

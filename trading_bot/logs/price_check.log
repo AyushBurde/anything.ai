@@ -1,0 +1,4 @@
+2026-04-16 23:41:30 | INFO     | trading_bot | Logging initialized → logs\trading_bot_20260416_234130.log
+2026-04-16 23:41:30 | DEBUG    | trading_bot.client | BinanceClient initialized (key=…PhHfWa)
+2026-04-16 23:41:30 | DEBUG    | trading_bot.client | API Request: GET /fapi/v1/ticker/price | params={'symbol': 'BTCUSDT'}
+2026-04-16 23:41:31 | DEBUG    | trading_bot.client | API Response: HTTP 200 | body={"symbol":"BTCUSDT","price":"74265.50","time":1776363086287}

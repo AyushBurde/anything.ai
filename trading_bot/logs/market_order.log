@@ -1,0 +1,13 @@
+2026-04-16 23:41:56 | INFO     | trading_bot | Logging initialized → logs\trading_bot_20260416_234156.log
+2026-04-16 23:41:56 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-04-16 23:41:56 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-04-16 23:41:56 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-04-16 23:41:56 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-04-16 23:41:56 | INFO     | trading_bot.validators | All parameters validated: MARKET BUY BTCUSDT qty=0.001 price=None stop=None
+2026-04-16 23:41:56 | DEBUG    | trading_bot.client | BinanceClient initialized (key=…PhHfWa)
+2026-04-16 23:41:56 | DEBUG    | trading_bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.001, 'type': 'MARKET'}
+2026-04-16 23:41:56 | INFO     | trading_bot.orders | Placing MARKET BUY order: BTCUSDT qty=0.001 price=None stop=None
+2026-04-16 23:41:56 | DEBUG    | trading_bot.client | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.001, 'type': 'MARKET', 'timestamp': 1776363116540}
+2026-04-16 23:41:57 | DEBUG    | trading_bot.client | API Response: HTTP 200 | body={"orderId":13040553169,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"nn5bhLZYCmjztsjYMexxft","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-16 23:41:57 | INFO     | trading_bot.orders | Order placed successfully: orderId=13040553169 status=NEW
+2026-04-16 23:41:57 | INFO     | trading_bot | Order command completed successfully.
